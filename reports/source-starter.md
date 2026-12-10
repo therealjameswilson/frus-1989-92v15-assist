@@ -15,3 +15,7 @@
 - [Reagan Library: William J. Burns files](https://www.reaganlibrary.gov/sites/default/files/finding_aids_pdfs/220000.pdf): Pre-1989 policy background; open and closed folders are distinguished.
 - [NARA: State Department central files since 1973](https://www.archives.gov/research/foreign-policy/state-dept/rg-59-central-files/1973-1979): NARA’s guide says files from 1980 onward remain at State. Do not represent 1989–1992 cables as available in AAD; confirm custody and access for each accession.
 - [Published FRUS source guide for the Bush administration](https://history.state.gov/historicaldocuments/frus1989-92v31/sources): Identify State office files and agency research routes; this is another volume’s source list, not proof of South Asia documents.
+
+## Scowcroft and Haass follow-up
+
+Added one fully reviewed Haass memorandum (April 6, 1990), five online Haass folder leads and five Scowcroft series leads. Current total: 53 selections and leads. Series leads do not establish document availability.

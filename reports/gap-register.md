@@ -19,3 +19,7 @@ Add Sri Lanka, Nepal, Bhutan and Maldives leads; develop Bangladesh humanitarian
 ## State records and source-note verification
 
 Confirm RG 59/office-file custody, accessions, box and folder locators; verify each item’s original marking and release history against scans.
+
+## Scowcroft–Haass policy trail
+
+Collate the April 6, 1990 Haass memorandum with Scowcroft records; review the three Afghanistan working folders and the India/Pakistan working folder. Recover the 1990 Gates mission report and decisions on certification and Afghan arms supplies. Old tamu.edu Scowcroft PDF links redirected to the library homepage during this check; use current NARA series records and confirm access.
