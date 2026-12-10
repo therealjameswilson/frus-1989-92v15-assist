@@ -21,3 +21,7 @@ Official volume page:
 - Source starter report in `reports/source-starter.md`.
 
 Generated from the history.state.gov Status of the Series snapshot checked on May 29, 2026.
+
+## December 10, 2026 archival enrichment
+
+Four draft chapters: India; Afghanistan; Pakistan; Regional. The canonical dataset is `data/research.json`; its browser mirror and static tables contain the same entries. `reports/draft-selections.csv` provides the selection register. Records retain evidence limits and next actions.

@@ -1,16 +1,21 @@
-# Gap Register
+# Research gaps — December 10, 2026
 
-Volume: Foreign Relations of the United States, 1989-1992, Volume XV, South Asia
+## India
 
-Status source: https://history.state.gov/historicaldocuments/status-of-the-series
+Fill the 1990 and 1992 gaps; locate economic-policy and export-control decision papers.
 
-Checked: May 29, 2026
+## Afghanistan
 
-| ID | Area | Previous gap | Fix | Status |
-| --- | --- | --- | --- | --- |
-| gap-001 | Coverage | No dedicated public page for this Being Researched volume. | Dedicated GitHub Pages workspace generated and linked from Compiler Assist. | Closed structurally |
-| gap-002 | Source inventory | No public source-launchpad table. | Seeded official, archival, FOIA, NARA Scout, NARA Catalog, and presidential-library leads. | Closed structurally |
-| gap-003 | Document candidates | No document-candidate table. | Added starter candidate buckets with repository, source lead, and next action fields. | Seeded; needs archival enrichment |
-| gap-004 | Persons | No persons queue. | Added role-based persons roster queue for verification and name expansion. | Seeded; needs name verification |
-| gap-005 | Chronology | No chronology table. | Added scope anchors and lane-specific chronology queues. | Seeded; needs event extraction |
-| gap-006 | Companion workbench | Existing richer workbench was not consistently linked. | Linked South Asia companion workbench. | Closed |
+Locate 1991–1992 settlement and aid-termination decision papers; distinguish released records from withdrawn minutes.
+
+## Pakistan
+
+Collate the 1989 certification and 1990 non-certification decision chain, including State and intelligence inputs.
+
+## Regional
+
+Add Sri Lanka, Nepal, Bhutan and Maldives leads; develop Bangladesh humanitarian and democracy coverage.
+
+## State records and source-note verification
+
+Confirm RG 59/office-file custody, accessions, box and folder locators; verify each item’s original marking and release history against scans.
