@@ -19,3 +19,8 @@
 ## Scowcroft and Haass follow-up
 
 Added one fully reviewed Haass memorandum (April 6, 1990), five online Haass folder leads and five Scowcroft series leads. Current total: 53 selections and leads. Series leads do not establish document availability.
+
+
+## December 11 scan review
+
+Eight document selections added with complete selected-page visual review; 61 total entries including folder and series leads. See scan-review-2026-12-11.html.
