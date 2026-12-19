@@ -25,3 +25,5 @@ Generated from the history.state.gov Status of the Series snapshot checked on Ma
 ## December 10, 2026 archival enrichment
 
 Four draft chapters: India; Afghanistan; Pakistan; Regional. The canonical dataset is `data/research.json`; its browser mirror and static tables contain the same entries. `reports/draft-selections.csv` provides the selection register. Records retain evidence limits and next actions.
+
+- [January 31, 1992 Bush–Rao memorandum](https://therealjameswilson.github.io/frus-1989-92v15-assist/#bush-rao-1992-01-31): exact mirror of the existing GIG print packet, with copyable Source Note and checksum.
