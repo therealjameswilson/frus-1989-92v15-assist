@@ -1,0 +1,16 @@
+{
+  "source": "https://archives.federalregister.gov/issue_slice/1992/10/19/47555-47564.pdf#page=3",
+  "source_physical_scans": [
+    3,
+    4
+  ],
+  "printed_pages": [
+    47557,
+    47558
+  ],
+  "publication_id": "FR Doc. 92-25458",
+  "source_sha256": "3106f5398d48f2aa053b68e1bb52cf47caa87f6cd08e5e3fa33a324ae7d97836",
+  "packet_sha256": "0bbd8ab4199d938e15dd1481a115cb7e834155714f38dd10b7bf3de83800da4b",
+  "packet_pages": 3,
+  "verification": "Source scans 3 and 4 raster-identical to packet pages 1 and 2 at default render scale."
+}
