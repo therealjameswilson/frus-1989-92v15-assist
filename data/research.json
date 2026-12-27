@@ -793,21 +793,22 @@
     {
       "id": "south-660158217",
       "naid": "660158217",
-      "title": "Pakistani Ambassador's Credentials Ceremony, December 17, 1990",
+      "title": "Memorandum of Conversation — Pakistani Ambassador’s Credentials Ceremony",
       "date": "1990-12-17",
       "chapter": "Pakistan",
       "repository": "George H.W. Bush Presidential Library / NARA",
       "sourceLead": "source-memcons",
       "source_url": "https://www.bush41library.gov/digital-research-room/finding-aid/foia/records-memcons-and-telcons-january-1989-december-1991",
       "url": "https://catalog.archives.gov/id/660158217",
-      "pdf_url": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-nsc/321498039/1990-12-17--Shaikh.pdf",
+      "pdf_url": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-nsc/321498039/1990-12-17--Shaikh.pdf#page=1",
       "local_id": "",
-      "series": "Presidential Memcon Files",
-      "status": "Draft selection — item scan linked",
-      "evidence": "Finding-aid metadata checked 2026-12-10; contents not yet reviewed.",
-      "action": "Read the released record, identify policy decisions and omissions, and verify the archival source note before selection.",
-      "rationale": "Trace bilateral diplomacy, assistance decisions, and nuclear-policy deliberations.",
-      "source_note": "Finding-aid lead: George H.W. Bush Presidential Library / NARA, Presidential Memcon Files, , Pakistani Ambassador's Credentials Ceremony, December 17, 1990. NARA identifier 660158217. Document-level citation not yet established."
+      "series": "Richard N. Haass Files, Chronological Files",
+      "status": "A proposed — complete released memcon, source-verified",
+      "evidence": "NAID 660158217; folder CF80013-003; FOIA 2004-0416-F; citation marker p. 4. Three body pages plus terminal provenance. Drafted-by identity not established. Declassified July 16, 2025. December 19 outgoing draft is a distinct reporting witness, not verified sent.",
+      "action": "Compare the December 19 draft reporting telegram and locate actual issued copy; compare diary timing.",
+      "rationale": "Direct Bush–Shaikh discussion of bilateral statutory constraints, Gulf diplomacy and regional nonproliferation. The President favored continued discussion; no resolution recorded.",
+      "source_note": "Source: Bush Library, George H.W. Bush Presidential Records, National Security Council, Richard N. Haass Files, Chronological Files, OA/ID CF80013, Chron File: January 1991 [1]. Confidential. The meeting took place in the Red Room of the White House. The header lists 3:00–4:30 p.m.",
+      "packet_url": "documents/XV-1990-12-17-Bush-Shaikh-Memcon-Packet.pdf"
     },
     {
       "id": "south-428081411",
@@ -1932,10 +1933,10 @@
     {
       "id": "chrono-south-660158217",
       "date": "1990-12-17",
-      "label": "Pakistani Ambassador's Credentials Ceremony, December 17, 1990",
-      "note": "Trace bilateral diplomacy, assistance decisions, and nuclear-policy deliberations.",
-      "source": "https://catalog.archives.gov/id/660158217",
-      "status": "Draft selection — item scan linked",
+      "label": "Memorandum of Conversation — Pakistani Ambassador’s Credentials Ceremony",
+      "note": "Direct Bush–Shaikh discussion of bilateral statutory constraints, Gulf diplomacy and regional nonproliferation. The President favored continued discussion; no resolution recorded.",
+      "source": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-nsc/321498039/1990-12-17--Shaikh.pdf#page=1",
+      "status": "A proposed — complete released memcon, source-verified",
       "chapter": "Pakistan"
     },
     {
